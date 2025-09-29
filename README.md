@@ -7,3 +7,4 @@
 # HSWORK
 # HSWORK
 # HSWORK
+# my-new-project-script
